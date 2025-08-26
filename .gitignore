@@ -1,0 +1,44 @@
+# Зависимости
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Переменные окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Логи
+logs
+*.log
+
+# Модели face-api.js (большие файлы)
+models/
+
+# Временные файлы
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Фотографии пользователей (временные)
+uploads/
+photos/
+
+# Сборка
+dist/
+build/
+
+# Тесты
+coverage/ 

@@ -1,0 +1,30 @@
+{
+  "name": "loveoracle-ai",
+  "version": "1.0.0",
+  "description": "Telegram bot for love compatibility analysis using AI",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "download-models": "node scripts/download-models.js",
+    "setup": "npm run download-models"
+  },
+  "keywords": ["telegram", "bot", "ai", "love", "compatibility", "astrology"],
+  "author": "LoveOracle AI",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "moment": "^2.29.4",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+} 
